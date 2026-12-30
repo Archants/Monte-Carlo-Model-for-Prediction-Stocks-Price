@@ -50,7 +50,6 @@ Model pilihan memberi rentang yang lebih sempit daripada random walk dasar, teta
 │  ├─ 02_model_BBRI.ipynb          model BBRI
 │  └─ final_notebook.ipynb         gabungan dan perbandingan tiga saham
 ├─ src/alat_uji.py                 aturan uji dan fungsi bersama
-├─ rencana.md                      rencana kerja kelompok
 └─ requirements.txt
 ```
 
